@@ -1,2 +1,2 @@
-# code_java_chai
+# code_javascript_chai
 javascript indetailed learn
